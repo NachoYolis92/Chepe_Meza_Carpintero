@@ -1,4 +1,4 @@
-# Chepe Meza Carpintero — v1.5.0
+# Chepe Meza Carpintero — v1.6.0
 
 App web instalable (PWA) para el taller de Chepe Meza: cotizaciones por recetas, PDF para clientes, catálogo, proyectos, horas, gastos fijos y finanzas.
 
